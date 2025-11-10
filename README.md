@@ -54,3 +54,4 @@ Este projeto foi construído utilizando as seguintes tecnologias e frameworks:
     * Abra o projeto em sua IDE Java (IntelliJ IDEA, Eclipse, etc.).
     * A IDE deve reconhecer o projeto Maven (`pom.xml`) e baixar as dependências.
     * Localize a classe `agenda_de_contatos.Launcher` e execute-a como uma aplicação Java. A configuração de execução (`Launcher.xml`) já inclui os parâmetros de VM necessários (`--enable-native-access`).
+"# slsf-agenda-de-contatos" 
